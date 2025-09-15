@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fff;
+  color: #2c2c2c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+.container {
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fff;
+}
+.logo {
+  width: 50px;
+  margin-bottom: 20px;
+}
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+p {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.newsletter-form input {
+  width: 100%;
+  max-width: 400px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #fafafa;
+  box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.03), 0px 8px 12px 0px rgba(0, 0, 0, 0.08);
+}
+.newsletter-form button {
+  width: 100%;
+  max-width: 400px;
+  padding: 15px;
+  background-color: #2a5bd7;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.03), 0px 8px 12px 0px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.3s ease;
+}
+.newsletter-form button:hover {
+  background-color: #1d44a6;
+}
+small {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+@media (min-width: 600px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+  p {
+    font-size: 1.05rem;
+  }
+  .newsletter-form input,
+  .newsletter-form button {
+    font-size: 1.05rem;
+    padding: 16px;
+  }
+}
+@media (min-width: 900px) {
+  .container {
+    padding: 60px 40px;
+  }
+  h1 {
+    font-size: 2.5rem;
+  }
+  p {
+    font-size: 1.1rem;
+  }
+  .newsletter-form input,
+  .newsletter-form button {
+    padding: 18px;
+    font-size: 1.1rem;
+  }
+}
+@media (max-width: 400px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  p {
+    font-size: 0.95rem;
+  }
+  .newsletter-form input,
+  .newsletter-form button {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+}
